@@ -1,0 +1,18 @@
+[project]
+name = "library-go-cobra"
+type = "library"
+stack = "go"
+template = "cobra"
+ci = "github"
+language = "go"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/library-go-cobra"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
